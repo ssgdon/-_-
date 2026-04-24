@@ -14,6 +14,15 @@ import { mockProduct } from "@/data/mock-product";
 
 type Params = { lot: string };
 
+// 정적 export(GitHub Pages) 빌드 시 어떤 lot 경로를 사전 생성할지 알려줍니다.
+// 데모 단계에서는 단일 mock 로트만 사전 생성합니다.
+export function generateStaticParams(): Params[] {
+  return [{ lot: mockProduct.id }];
+}
+
+// 사전 생성된 파라미터 외 경로는 404 로 처리(정적 export 호환).
+export const dynamicParams = false;
+
 export default function ProductPage({ params }: { params: Params }) {
   // 데모 환경: mock 데이터의 id와 일치하는 경우에만 표시
   if (params.lot !== mockProduct.id) {

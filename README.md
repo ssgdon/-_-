@@ -23,15 +23,45 @@
 
 ## 실행 방법
 
+### 로컬 개발
+
 ```bash
 npm install
 npm run dev
 # http://localhost:3000 열기
 ```
 
+### 정적 export (GitHub Pages 와 동일한 산출물)
+
+```bash
+npm run build
+# 결과물: ./out  (그대로 정적 호스팅 가능)
+npx serve out  # 로컬 미리보기 (선택)
+```
+
 - 모바일 우선 설계 (375px 기준 최적화). 데스크톱 브라우저에서도 중앙 모바일
   뷰포트로 렌더됩니다.
 - 별도 앱 설치 불필요. 브라우저에서 바로 열립니다.
+
+### 🌐 GitHub Pages 배포
+
+이 저장소는 `.github/workflows/deploy.yml` 워크플로로 **자동 배포**됩니다.
+
+**최초 1회 GitHub 저장소 설정**:
+
+1. 저장소 페이지 → **Settings** → **Pages**
+2. *Source* 항목을 **GitHub Actions** 로 변경
+3. (선택) *Custom domain* 미설정 시 기본 URL:
+   `https://ssgdon.github.io/-_-/`
+4. 워크플로 트리거: `main` 또는 `claude/**` 브랜치에 push 시 자동 실행
+5. **Actions** 탭에서 진행 상황 확인 → 완료되면 위 URL 에서 확인 가능
+
+**경로 안내**:
+- 진입: `https://ssgdon.github.io/-_-/`
+- 상세: `https://ssgdon.github.io/-_-/product/SD-BD-2026-0420-A14/`
+
+> `next.config.mjs` 의 `basePath: "/-_-"` 가 저장소 이름과 일치해야 합니다.
+> 다른 이름의 저장소로 fork 시 이 값을 함께 수정하세요.
 
 ---
 
