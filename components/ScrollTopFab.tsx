@@ -19,9 +19,9 @@ export default function ScrollTopFab() {
       type="button"
       aria-label="맨 위로"
       onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
-      className="fixed bottom-[96px] right-4 z-40 flex h-11 w-11 items-center justify-center rounded-full bg-brand-ink/90 text-white shadow-card backdrop-blur transition active:scale-95 animate-fade-in"
+      className="fixed bottom-[104px] right-4 z-40 flex h-11 w-11 items-center justify-center rounded-full bg-ink text-white shadow-card transition active:scale-95 animate-fade-in"
     >
-      <ArrowUp className="h-4 w-4" />
+      <ArrowUp className="h-4 w-4" strokeWidth={2.5} />
     </button>
   );
 }

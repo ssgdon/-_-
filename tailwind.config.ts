@@ -8,23 +8,28 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        brand: {
-          green: "#2D5A3D",
-          greenDark: "#1E3F2A",
-          greenLight: "#4A7A5C",
-          cream: "#FAF7F2",
-          creamDark: "#F0EBE0",
-          orange: "#E87A47",
-          orangeLight: "#F29670",
-          ink: "#1C1C1C",
-          gray: "#6B6B6B",
-          grayLight: "#E5E3DE",
+        // 디자인 가이드 시맨틱 토큰
+        primary: {
+          DEFAULT: "#7C3AED", // Purple 600 — CTA, 강조
+          dark: "#6D28D9",    // Hover/Pressed
+          light: "#EDE9FE",   // 선택 카드/칩 배경
+          400: "#A78BFA",     // 미세 보조 (헤더 그라데이션 등)
+        },
+        surface: "#FAFAFA",   // 약한 면 분리
+        ink: "#18181B",       // Text Primary
+        muted: "#71717A",     // Text Secondary
+        subtle: "#A1A1AA",    // Text Tertiary
+        line: "#E4E4E7",      // Border
+        warning: {
+          DEFAULT: "#FACC15", // Accent Yellow — 주의 아이콘 한정
+          soft: "#FEF9C3",    // 주의 카드 배경
+          ink: "#854D0E",     // 주의 텍스트
         },
       },
       fontFamily: {
         sans: [
+          "Pretendard Variable",
           "Pretendard",
-          "Inter",
           "-apple-system",
           "BlinkMacSystemFont",
           "system-ui",
@@ -37,9 +42,26 @@ const config: Config = {
           "sans-serif",
         ],
       },
+      fontSize: {
+        // 가이드 타이포 시스템
+        caption: ["12px", { lineHeight: "1.5", letterSpacing: "-0.005em" }],
+        chip: ["14px", { lineHeight: "1.4", letterSpacing: "-0.01em", fontWeight: "500" }],
+        body: ["16px", { lineHeight: "1.55", letterSpacing: "-0.01em", fontWeight: "500" }],
+        button: ["16px", { lineHeight: "1.2", letterSpacing: "-0.01em", fontWeight: "600" }],
+        subtitle: ["14px", { lineHeight: "1.55", letterSpacing: "-0.005em" }],
+        title: ["24px", { lineHeight: "1.35", letterSpacing: "-0.025em", fontWeight: "700" }],
+      },
+      borderRadius: {
+        // 가이드: Card 16, Button/Input 12, Chip 999
+        card: "16px",
+        btn: "12px",
+        chip: "9999px",
+      },
       boxShadow: {
-        soft: "0 2px 12px rgba(28, 28, 28, 0.06)",
-        card: "0 4px 24px rgba(28, 28, 28, 0.08)",
+        // 가이드는 그림자 최소화. CTA 상단 분리감만 유지.
+        cta: "0 -4px 12px rgba(24, 24, 27, 0.04)",
+        soft: "0 1px 3px rgba(24, 24, 27, 0.04)",
+        card: "0 4px 16px rgba(24, 24, 27, 0.06)",
       },
       animation: {
         "fade-in": "fadeIn 0.6s ease-out forwards",
