@@ -21,7 +21,7 @@ export const viewport: Viewport = {
   width: "device-width",
   initialScale: 1,
   maximumScale: 1,
-  themeColor: "#FAF7F2",
+  themeColor: "#FFFFFF",
 };
 
 export default function RootLayout({
@@ -31,8 +31,8 @@ export default function RootLayout({
 }) {
   return (
     <html lang="ko">
-      <body className="min-h-screen bg-brand-cream text-brand-ink antialiased">
-        <div className="mx-auto max-w-[480px] min-h-screen bg-brand-cream shadow-soft md:my-6 md:rounded-[32px] md:overflow-hidden md:border md:border-brand-grayLight">
+      <body className="min-h-screen overflow-x-hidden bg-white text-ink antialiased">
+        <div className="mx-auto min-h-screen max-w-[480px] overflow-x-hidden bg-white shadow-soft md:my-6 md:overflow-hidden md:rounded-3xl md:border md:border-line">
           {children}
         </div>
       </body>

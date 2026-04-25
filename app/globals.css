@@ -5,16 +5,21 @@
 @tailwind utilities;
 
 :root {
-  --brand-green: #2d5a3d;
-  --brand-green-dark: #1e3f2a;
-  --brand-cream: #faf7f2;
-  --brand-orange: #e87a47;
+  --primary: #7c3aed;
+  --primary-dark: #6d28d9;
+  --primary-light: #ede9fe;
+  --ink: #18181b;
+  --muted: #71717a;
+  --subtle: #a1a1aa;
+  --line: #e4e4e7;
+  --surface: #fafafa;
+  --warning: #facc15;
 }
 
 html,
 body {
-  background-color: var(--brand-cream);
-  color: #1c1c1c;
+  background-color: #ffffff;
+  color: var(--ink);
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   font-feature-settings: "ss01", "ss02", "cv01", "cv11";
@@ -22,7 +27,7 @@ body {
 
 body {
   font-family:
-    "Pretendard Variable", Pretendard, Inter, -apple-system, BlinkMacSystemFont,
+    "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont,
     system-ui, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
   letter-spacing: -0.01em;
 }
@@ -55,7 +60,6 @@ body {
   }
 }
 
-/* 프린트용 미세 조정 */
 ::selection {
-  background: rgba(45, 90, 61, 0.14);
+  background: rgba(124, 58, 237, 0.16);
 }
