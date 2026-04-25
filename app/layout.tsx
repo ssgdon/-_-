@@ -31,8 +31,8 @@ export default function RootLayout({
 }) {
   return (
     <html lang="ko">
-      <body className="min-h-screen bg-white text-ink antialiased">
-        <div className="mx-auto min-h-screen max-w-[480px] bg-white shadow-soft md:my-6 md:overflow-hidden md:rounded-3xl md:border md:border-line">
+      <body className="min-h-screen overflow-x-hidden bg-white text-ink antialiased">
+        <div className="mx-auto min-h-screen max-w-[480px] overflow-x-hidden bg-white shadow-soft md:my-6 md:overflow-hidden md:rounded-3xl md:border md:border-line">
           {children}
         </div>
       </body>

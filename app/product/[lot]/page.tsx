@@ -27,7 +27,7 @@ export default function ProductPage({ params }: { params: Params }) {
   }
 
   return (
-    <div className="relative bg-white pb-28 animate-fade-in">
+    <div className="relative overflow-x-hidden bg-white pb-28 animate-fade-in">
       <ProductHeader product={mockProduct} />
 
       <RevealOnScroll>
@@ -59,10 +59,10 @@ export default function ProductPage({ params }: { params: Params }) {
       </RevealOnScroll>
 
       <div className="px-5 pb-8 pt-2 text-center">
-        <p className="text-[11px] leading-relaxed text-subtle">
-          본 화면의 수치는 데모용 가상 데이터예요. 정식 서비스에서는
+        <p className="text-[12px] leading-relaxed text-subtle">
+          이 화면의 수치는 데모용 가상 데이터예요. 정식 서비스에선
           <br />
-          백두대간 영농조합법인·KOTITI 시험연구원 실측 데이터로 연동됩니다.
+          백두대간 영농조합법인·KOTITI 시험연구원 실측 데이터로 보여드릴게요.
         </p>
       </div>
 

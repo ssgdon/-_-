@@ -21,7 +21,7 @@ export default function LandingPage() {
     <main className="relative flex min-h-screen flex-col bg-white px-5 pb-8 pt-6 animate-fade-in">
       <header className="flex items-center justify-between">
         <div className="flex items-center gap-2.5">
-          <div className="flex h-10 w-10 items-center justify-center rounded-2xl bg-primary text-white font-bold tabular text-[15px] shadow-soft">
+          <div className="tabular flex h-10 w-10 items-center justify-center rounded-2xl bg-primary text-[15px] font-bold text-white shadow-soft">
             슭
           </div>
           <div className="flex flex-col leading-tight">
@@ -33,34 +33,33 @@ export default function LandingPage() {
             </span>
           </div>
         </div>
-        <span className="rounded-full border border-line bg-white px-3 py-1 text-[11px] font-medium text-muted">
+        <span className="rounded-chip border border-line bg-white px-3 py-1 text-[11px] font-medium text-muted">
           데모 Ver. 0.1
         </span>
       </header>
 
-      <section className="mt-12 flex flex-col gap-3">
-        <span className="inline-flex w-fit items-center gap-1.5 rounded-full bg-primary-light px-3 py-1 text-[12px] font-semibold text-primary-dark">
-          <Sparkles className="h-3.5 w-3.5" />
+      <section className="mt-10 flex flex-col gap-3">
+        <span className="inline-flex w-fit items-center gap-1.5 rounded-chip bg-primary-light px-3 py-1.5 text-[12px] font-semibold text-primary-dark">
+          <Sparkles className="h-3.5 w-3.5" strokeWidth={2.25} />
           임산부·유아식 프리미엄 돈육
         </span>
-        <h1 className="text-[28px] font-bold leading-[1.25] tracking-tight text-ink text-balance">
-          지금 구매하신 한 팩의
+        <h1 className="text-[30px] font-bold leading-[1.2] tracking-tight text-ink text-balance">
+          임신 중에도
           <br />
-          모든 이력을
-          <br />
-          <span className="text-primary">투명하게</span> 확인해보세요
+          <span className="text-primary">안심하고</span> 드실 수 있게
         </h1>
-        <p className="mt-1 text-[14px] leading-relaxed text-muted text-balance">
-          포장지의 QR 코드를 스캔하면 사육부터 배송까지 5단계 실측 데이터를 한
-          화면에서 확인할 수 있어요.
+        <p className="mt-1.5 text-[15px] leading-relaxed text-muted text-balance">
+          사육부터 식탁까지, 이 한 팩이 어떻게 자라왔는지
+          <br />
+          5단계로 함께 따라가봐요.
         </p>
       </section>
 
-      <section className="relative mt-10 flex flex-1 items-center justify-center">
+      <section className="relative mt-8 flex flex-1 items-center justify-center">
         <button
           type="button"
           onClick={handleScan}
-          aria-label="QR 스캔 시작"
+          aria-label="QR 스캔으로 이력 확인 시작"
           className="group relative flex h-[280px] w-[280px] items-center justify-center rounded-3xl border-2 border-dashed border-primary/30 bg-white shadow-soft transition-all active:scale-[0.98]"
         >
           <div className="absolute inset-0 overflow-hidden rounded-[22px]">
@@ -95,9 +94,9 @@ export default function LandingPage() {
               </div>
             </div>
 
-            <span className="flex items-center gap-1.5 text-[14px] font-semibold text-primary">
-              <ScanLine className="h-4 w-4" />
-              {scanning ? "스캔 중이에요" : "QR 스캔해보기"}
+            <span className="flex items-center gap-1.5 text-[15px] font-bold text-primary">
+              <ScanLine className="h-4 w-4" strokeWidth={2.25} />
+              {scanning ? "스캔 중이에요" : "QR로 이력 확인하기"}
             </span>
           </div>
         </button>
@@ -109,8 +108,8 @@ export default function LandingPage() {
         <StatTile label="콜드체인" value="평균 4.2°C" />
       </section>
 
-      <footer className="mt-8 flex items-center justify-center gap-1.5 text-[11px] text-muted">
-        <ShieldCheck className="h-3.5 w-3.5 text-primary" />
+      <footer className="mt-8 flex items-center justify-center gap-1.5 text-[12px] text-muted">
+        <ShieldCheck className="h-3.5 w-3.5 text-primary" strokeWidth={2.25} />
         <span>백두대간 영농조합법인 × KOTITI 시험연구원 공식 데이터</span>
       </footer>
     </main>
@@ -120,8 +119,8 @@ export default function LandingPage() {
 function StatTile({ label, value }: { label: string; value: string }) {
   return (
     <div className="rounded-card border border-line bg-white px-2 py-3.5">
-      <div className="text-[11px] font-medium text-muted">{label}</div>
-      <div className="tabular mt-1 text-[13px] font-bold text-ink">{value}</div>
+      <div className="text-[12px] font-medium text-muted">{label}</div>
+      <div className="tabular mt-1 text-[14px] font-bold text-ink">{value}</div>
     </div>
   );
 }

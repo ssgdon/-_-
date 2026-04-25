@@ -17,11 +17,11 @@ export default function BottomCTA() {
         <div className="flex gap-2">
           <button
             type="button"
-            onClick={() => show("구독 신청 페이지는 준비 중이에요.")}
+            onClick={() => show("구독 신청은 준비 중이에요. 곧 만나요!")}
             className="flex flex-1 items-center justify-center gap-1.5 rounded-btn bg-primary px-4 py-4 text-[15px] font-semibold text-white transition active:scale-[0.98] active:bg-primary-dark"
           >
             <ShoppingBag className="h-4 w-4" strokeWidth={2.25} />
-            슭돈 맘스 구독하기
+            정기 구독하기
           </button>
           <button
             type="button"
@@ -29,14 +29,14 @@ export default function BottomCTA() {
             className="flex flex-1 items-center justify-center gap-1.5 rounded-btn border border-line bg-white px-4 py-4 text-[15px] font-semibold text-ink transition active:scale-[0.98]"
           >
             <CalendarCheck className="h-4 w-4 text-primary" strokeWidth={2.25} />
-            매장 방문 예약
+            매장에 가볼게요
           </button>
         </div>
       </div>
 
       {toast && (
         <div className="pointer-events-none fixed inset-x-0 bottom-[100px] z-50 flex justify-center px-6">
-          <div className="rounded-chip bg-ink/90 px-4 py-2.5 text-center text-[12.5px] font-medium text-white shadow-card animate-fade-in text-balance">
+          <div className="rounded-chip bg-ink/90 px-4 py-2.5 text-center text-[13px] font-medium text-white shadow-card animate-fade-in text-balance">
             {toast}
           </div>
         </div>

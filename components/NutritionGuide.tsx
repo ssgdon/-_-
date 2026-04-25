@@ -10,27 +10,27 @@ type Props = {
 
 export default function NutritionGuide({ nutrition }: Props) {
   return (
-    <section className="px-5 py-8">
+    <section className="overflow-hidden px-5 py-8">
       <SectionTitle
-        eyebrow="STEP 5 · 섭취 가이드"
+        eyebrow="STEP 5 · 영양"
         icon={<Baby className="h-3.5 w-3.5" strokeWidth={2.25} />}
-        title="임산부를 위한 가이드"
-        subtitle="영양소 함량과 권장 섭취량을 한눈에 확인하실 수 있어요."
+        title="임산부에게 좋은 영양"
+        subtitle="임신 중에 부족하기 쉬운 철분과 단백질을 한 팩에 담았어요."
       />
 
       <div className="overflow-hidden rounded-card border border-line bg-white">
         <div className="flex items-center gap-3 bg-primary-light p-4">
-          <div className="flex h-11 w-11 flex-shrink-0 items-center justify-center rounded-2xl bg-primary text-white">
+          <div className="flex h-12 w-12 flex-shrink-0 items-center justify-center rounded-2xl bg-primary text-white">
             <Baby className="h-5 w-5" strokeWidth={2.25} />
           </div>
           <div>
-            <div className="text-[11.5px] font-semibold text-primary-dark">
-              일일 권장 섭취량
+            <div className="text-[12px] font-semibold text-primary-dark">
+              하루 권장 섭취량
             </div>
-            <div className="tabular mt-0.5 text-[18px] font-bold leading-none text-ink">
+            <div className="tabular mt-0.5 text-[20px] font-bold leading-none text-ink">
               {nutrition.recommendedDailyIntake}
-              <span className="ml-1.5 text-[11px] font-medium text-muted">
-                (100g당 기준)
+              <span className="ml-1.5 text-[12px] font-medium text-muted">
+                100g당
               </span>
             </div>
           </div>
@@ -83,19 +83,19 @@ function NutrientCell({
   return (
     <div className="flex flex-col items-center gap-1.5 p-4 text-center">
       <div
-        className={`flex h-9 w-9 items-center justify-center rounded-xl ${iconClass}`}
+        className={`flex h-10 w-10 items-center justify-center rounded-xl ${iconClass}`}
       >
         {icon}
       </div>
-      <div className="text-[11px] font-medium text-muted">{label}</div>
-      <div className="tabular text-[18px] font-bold leading-none text-ink">
+      <div className="text-[12px] font-medium text-muted">{label}</div>
+      <div className="tabular text-[20px] font-bold leading-none text-ink">
         {value}
-        <span className="ml-0.5 text-[11px] font-semibold text-muted">
+        <span className="ml-0.5 text-[12px] font-semibold text-muted">
           {unit}
         </span>
       </div>
       {sub && (
-        <span className="rounded-chip bg-surface px-2 py-0.5 text-[10px] font-semibold text-muted">
+        <span className="rounded-chip bg-surface px-2 py-0.5 text-[11px] font-semibold text-muted">
           {sub}
         </span>
       )}

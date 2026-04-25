@@ -9,25 +9,25 @@ type Props = {
 
 export default function ExpertComment({ comment }: Props) {
   return (
-    <section className="px-5 pb-2">
+    <section className="overflow-hidden px-5 pb-2">
       <article className="relative overflow-hidden rounded-card border border-primary/15 bg-primary-light/60 p-5">
         <Quote
           className="absolute right-4 top-4 h-12 w-12 text-primary/15"
           strokeWidth={1.5}
         />
         <div className="relative">
-          <p className="text-[15px] font-semibold leading-relaxed text-ink text-balance">
+          <p className="text-[16px] font-semibold leading-relaxed text-ink text-balance">
             “{comment.text}”
           </p>
-          <div className="mt-4 flex items-center gap-2.5">
-            <div className="flex h-10 w-10 items-center justify-center rounded-2xl bg-primary text-white">
+          <div className="mt-4 flex items-center gap-3">
+            <div className="flex h-11 w-11 items-center justify-center rounded-2xl bg-primary text-white">
               <Stethoscope className="h-4 w-4" strokeWidth={2.25} />
             </div>
             <div>
-              <div className="text-[12.5px] font-bold text-ink">
+              <div className="text-[13.5px] font-bold text-ink">
                 {comment.doctorName} {comment.position}
               </div>
-              <div className="text-[11px] text-muted">
+              <div className="text-[12px] text-muted">
                 {comment.clinic} · 자문의
               </div>
             </div>
